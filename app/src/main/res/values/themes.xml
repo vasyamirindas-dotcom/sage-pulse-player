@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SagePulse" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#121513</item>
+        <item name="android:navigationBarColor">#121513</item>
+    </style>
+</resources>
